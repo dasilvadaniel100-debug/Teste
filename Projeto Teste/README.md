@@ -2,19 +2,35 @@
 <img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
 </div>
 
-# Run and deploy your AI Studio app
+# StudyMate - Aplicação de Estudo
 
-This contains everything you need to run your app locally.
+Esta é uma aplicação React moderna para gestão de estudos, com interface intuitiva e recursos de acompanhamento de progresso.
 
-View your app in AI Studio: https://ai.studio/apps/drive/1rvR21SZSE4_BG4W43PtLUO8J4P1mDvF4
+## Executar Localmente
 
-## Run Locally
+**Pré-requisitos:** Node.js (versão 18 ou superior)
 
-**Prerequisites:**  Node.js
+1. Instalar dependências:
+   ```bash
+   npm install
+   ```
 
+2. Executar o servidor de desenvolvimento:
+   ```bash
+   npm run dev
+   ```
 
-1. Install dependencies:
-   `npm install`
-2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
-3. Run the app:
-   `npm run dev`
+3. Abrir no navegador:
+   ```
+   http://localhost:3000
+   ```
+
+## Funcionalidades
+
+- Dashboard interativo
+- Gestão de disciplinas
+- Simulador de exames
+- Plano de estudo semanal
+- Biblioteca de materiais
+- Estatísticas de progresso
+- Sistema de gamificação
